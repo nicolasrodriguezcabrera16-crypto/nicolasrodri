@@ -2,73 +2,179 @@
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Assassin's Creed</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Assassin's Creed</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
 </head>
 
-<body style="background: url('') no-repeat center center/cover;">
+<body style="
+background: url('ima/assasin.jpg')
+no-repeat center center/cover;
+">
 
 <div class="container-fluid vh-100">
-  <div class="row h-100">
 
-    <!-- IZQUIERDA -->
-    <div class="col-md-6 d-flex flex-column justify-content-center p-5 bg-dark text-white">
+    <div class="row h-100">
 
-      <h1 class="display-4 fw-bold">Únete a la Hermandad</h1>
+       
 
-      <p class="lead mt-3">
-        Conviértete en un Assassin, domina el sigilo y lucha por la libertad a través de la historia.
-      </p>
+        <div class="col-md-6 d-flex flex-column justify-content-center p-5 bg-dark text-white">
 
-      <img src="ima/assa.jpg" 
-           class="w-100 mt-3 rounded shadow"
-           style="max-height: 350px; object-fit: cover;">
+            <h1 class="display-4 fw-bold">
+
+                Únete a la Hermandad
+
+            </h1>
+
+            <p class="lead mt-3">
+
+                Conviértete en un Assassin,
+                domina el sigilo y lucha por la libertad
+                a través de la historia.
+
+            </p>
+
+            <img
+            src="ima/assa.jpg"
+
+            class="w-100 mt-3 rounded shadow"
+
+            style="
+            max-height: 350px;
+            object-fit: cover;
+            ">
+
+        </div>
+
+   
+
+        <div class="col-md-6 d-flex justify-content-center align-items-center bg-light">
+
+            <form
+            class="p-4 border rounded shadow bg-white"
+
+            style="width: 350px;">
+
+                <h3 class="text-center mb-3">
+
+                    Regístrate en la Hermandad
+
+                </h3>
+
+              
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Nombre del Assassin
+
+                    </label>
+
+                    <input
+                    type="text"
+
+                    class="form-control"
+
+                    placeholder="Ingresa tu nombre">
+
+                </div>
+
+           
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Correo de Recluta
+
+                    </label>
+
+                    <input
+                    type="email"
+
+                    class="form-control"
+
+                    placeholder="correo@ejemplo.com">
+
+                </div>
+
+             
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Clave Secreta
+
+                    </label>
+
+                    <input
+                    type="password"
+
+                    class="form-control"
+
+                    placeholder="********">
+
+                </div>
+
+               
+                <div class="mb-3">
+
+                    <label class="form-label">
+
+                        Confirmar Clave
+
+                    </label>
+
+                    <input
+                    type="password"
+
+                    class="form-control"
+
+                    placeholder="********">
+
+                </div>
+
+            
+
+                <button
+                class="btn btn-danger w-100">
+
+                    Unirme Ahora
+
+                </button>
+
+              
+
+                <p class="text-center mt-3">
+
+                    ¿Ya perteneces a la Orden?
+
+                    <a href="iniciosesion.html">
+
+                        Inicia sesión
+
+                    </a>
+
+                </p>
+
+            </form>
+
+        </div>
 
     </div>
 
-    <!-- DERECHA -->
-    <div class="col-md-6 d-flex justify-content-center align-items-center bg-light">
-
-      <form class="p-4 border rounded shadow bg-white" style="width: 350px;">
-
-        <h3 class="text-center mb-3">Regístrate en la Hermandad</h3>
-
-        <div class="mb-3">
-          <label class="form-label">Nombre del Assassin</label>
-          <input type="text" class="form-control" placeholder="Ingresa tu nombre">
-        </div>
-
-        <div class="mb-3">
-          <label class="form-label">Correo de Recluta</label>
-          <input type="email" class="form-control" placeholder="correo@ejemplo.com">
-        </div>
-
-        <div class="mb-3">
-          <label class="form-label">Clave Secreta</label>
-          <input type="password" class="form-control" placeholder="********">
-        </div>
-
-        <div class="mb-3">
-          <label class="form-label">Confirmar Clave</label>
-          <input type="password" class="form-control" placeholder="********">
-        </div>
-
-        <button class="btn btn-danger w-100">Unirme Ahora</button>
-
-        <p class="text-center mt-3">
-          ¿Ya perteneces a la Orden? <a href="iniciosesion.html">Inicia sesion</a>
-        </p>
-
-      </form>
-
-    </div>
-
-  </div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
+
 </html>
